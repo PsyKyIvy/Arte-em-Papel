@@ -1,0 +1,660 @@
+/* ==================================================
+   ARTE EM PAPEL
+   CSS - PARTE 1
+================================================== */
+
+/* Fonte */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* Reset */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:#FFF6F8;
+
+    color:#444;
+
+}
+
+/* Barra de navegação */
+
+.navbar{
+
+    background:#ffffff;
+
+    padding:15px 0;
+
+    box-shadow:0 4px 15px rgba(0,0,0,.08);
+
+}
+
+.navbar-brand img{
+
+    width:60px;
+
+    border-radius:50%;
+
+}
+
+.navbar-brand h4{
+
+    color:#D96B8A;
+
+    font-weight:700;
+
+    margin:0;
+
+}
+
+.navbar-brand small{
+
+    color:#777;
+
+}
+
+.nav-link{
+
+    color:#555 !important;
+
+    font-weight:500;
+
+    margin-left:18px;
+
+    transition:.3s;
+
+}
+
+.nav-link:hover{
+
+    color:#D96B8A !important;
+
+}
+
+/* Hero */
+
+.hero{
+
+    min-height:100vh;
+
+    display:flex;
+
+    align-items:center;
+
+    padding-top:100px;
+
+}
+
+.hero h1{
+
+    font-size:58px;
+
+    font-weight:700;
+
+    color:#333;
+
+}
+
+.hero h1 span{
+
+    color:#D96B8A;
+
+}
+
+.hero p{
+
+    font-size:18px;
+
+    margin:25px 0;
+
+    line-height:1.8;
+
+}
+
+.hero-logo{
+
+    width:380px;
+
+    max-width:100%;
+
+    animation:flutuar 4s infinite ease-in-out;
+
+}
+
+/* Botões */
+
+.btn-principal{
+
+    background:#D96B8A;
+
+    color:white;
+
+    padding:14px 35px;
+
+    border-radius:50px;
+
+    text-decoration:none;
+
+    display:inline-block;
+
+    transition:.3s;
+
+    font-weight:600;
+
+}
+
+.btn-principal:hover{
+
+    background:#C95A7A;
+
+    transform:translateY(-3px);
+
+    color:white;
+
+}
+
+.btn-secundario{
+
+    margin-left:15px;
+
+    border:2px solid #D96B8A;
+
+    color:#D96B8A;
+
+    padding:14px 35px;
+
+    border-radius:50px;
+
+    text-decoration:none;
+
+    transition:.3s;
+
+    font-weight:600;
+
+}
+
+.btn-secundario:hover{
+
+    background:#D96B8A;
+
+    color:white;
+
+}
+
+/* Badge */
+
+.badge{
+
+    background:#FAD7E2;
+
+    color:#D96B8A;
+
+    padding:10px 18px;
+
+    font-size:14px;
+
+}
+
+/* Animação */
+
+@keyframes flutuar{
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-15px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+
+}
+
+/* ==========================================
+   PRODUTOS
+========================================== */
+
+.produtos{
+
+    padding:100px 0;
+
+    background:#ffffff;
+
+}
+
+.produtos h2{
+
+    font-size:42px;
+
+    font-weight:700;
+
+    color:#D96B8A;
+
+}
+
+.produtos p{
+
+    color:#666;
+
+}
+
+.produto-card{
+
+    background:#FFF6F8;
+
+    border-radius:20px;
+
+    padding:35px;
+
+    text-align:center;
+
+    transition:.4s;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    height:100%;
+
+}
+
+.produto-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 15px 35px rgba(217,107,138,.25);
+
+}
+
+.produto-card h3{
+
+    font-size:24px;
+
+    color:#D96B8A;
+
+    margin-bottom:15px;
+
+}
+
+.produto-card h4{
+
+    font-size:30px;
+
+    color:#444;
+
+    margin-bottom:15px;
+
+    font-weight:700;
+
+}
+
+.produto-card p{
+
+    color:#666;
+
+}
+
+.destaque{
+
+    border:3px solid #D96B8A;
+
+}
+
+/* ==========================================
+   SOBRE
+========================================== */
+
+.sobre{
+
+    padding:100px 0;
+
+    background:#FFF6F8;
+
+}
+
+.sobre h2{
+
+    font-size:42px;
+
+    color:#D96B8A;
+
+    font-weight:700;
+
+    margin-bottom:20px;
+
+}
+
+.sobre p{
+
+    font-size:18px;
+
+    line-height:1.8;
+
+    color:#555;
+
+}
+
+.sobre img{
+
+    border-radius:50%;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.12);
+
+}
+
+/* ==========================================
+   TÍTULOS
+========================================== */
+
+section h2{
+
+    margin-bottom:20px;
+
+}
+
+section{
+
+    overflow:hidden;
+
+}
+
+/* ==========================================
+   GALERIA
+========================================== */
+
+.galeria{
+
+    padding:100px 0;
+
+    background:#ffffff;
+
+}
+
+.galeria img{
+
+    width:100%;
+
+    border-radius:20px;
+
+    cursor:pointer;
+
+    transition:.4s;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.10);
+
+}
+
+.galeria img:hover{
+
+    transform:scale(1.05);
+
+}
+
+/* ==========================================
+   MODELOS GRATUITOS
+========================================== */
+
+.modelos{
+
+    padding:100px 0;
+
+    background:#FFF6F8;
+
+}
+
+.modelos h2{
+
+    color:#D96B8A;
+
+    font-size:42px;
+
+    font-weight:700;
+
+}
+
+.modelos p{
+
+    color:#666;
+
+    margin-bottom:30px;
+
+}
+
+/* ==========================================
+   CONTATO
+========================================== */
+
+.contato{
+
+    padding:100px 0;
+
+    background:#ffffff;
+
+}
+
+.contato h2{
+
+    color:#D96B8A;
+
+    font-size:42px;
+
+    font-weight:700;
+
+}
+
+.contato p{
+
+    color:#666;
+
+    margin:25px 0;
+
+}
+
+/* ==========================================
+   RODAPÉ
+========================================== */
+
+footer{
+
+    background:#D96B8A;
+
+    color:white;
+
+    padding:50px 0;
+
+    text-align:center;
+
+}
+
+footer h4{
+
+    margin-top:15px;
+
+    font-weight:700;
+
+}
+
+footer p{
+
+    color:#ffeaf1;
+
+}
+
+footer hr{
+
+    border-color:rgba(255,255,255,.3);
+
+    margin:25px auto;
+
+    width:70%;
+
+}
+
+footer small{
+
+    color:#fff;
+
+}
+
+/* ==========================================
+   SCROLLBAR
+========================================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#FFF6F8;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#D96B8A;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#C85A79;
+
+}
+
+/* ==========================================
+   RESPONSIVIDADE
+========================================== */
+
+@media (max-width: 992px){
+
+    .hero{
+
+        text-align:center;
+
+        padding:140px 0 80px;
+
+    }
+
+    .hero h1{
+
+        font-size:42px;
+
+    }
+
+    .hero-logo{
+
+        width:280px;
+
+        margin-top:40px;
+
+    }
+
+    .btn-principal,
+    .btn-secundario{
+
+        display:block;
+
+        width:100%;
+
+        margin:10px 0;
+
+    }
+
+}
+
+@media (max-width: 768px){
+
+    .navbar-brand h4{
+
+        font-size:20px;
+
+    }
+
+    .hero h1{
+
+        font-size:34px;
+
+    }
+
+    .hero p{
+
+        font-size:16px;
+
+    }
+
+    .produto-card{
+
+        margin-bottom:20px;
+
+    }
+
+    .produtos,
+    .sobre,
+    .galeria,
+    .modelos,
+    .contato{
+
+        padding:70px 0;
+
+    }
+
+}
+
+@media (max-width:480px){
+
+    .hero{
+
+        padding-top:120px;
+
+    }
+
+    .hero h1{
+
+        font-size:28px;
+
+    }
+
+    .hero-logo{
+
+        width:220px;
+
+    }
+
+    section h2{
+
+        font-size:30px;
+
+    }
+
+    footer{
+
+        padding:35px 0;
+
+    }
+
+}
+
+#voltarTopo:hover{
+
+    transform:scale(1.1);
+
+    background:#C85A79;
+
+}
